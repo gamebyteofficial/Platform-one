@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PLATFORM ZERO</title>
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <!-- ===== Diegetic-minimal in-world UI ===== -->
+    <div id="game-ui" class="hidden">
+      <div id="crosshair"><span></span></div>
+      <div id="prompt"></div>
+      <div id="narration"></div>
+      <div id="dialogue">
+        <div id="speaker"></div>
+        <div id="line"></div>
+        <div id="choices"></div>
+        <div id="advance">[E]</div>
+      </div>
+      <div id="toast"></div>
+    </div>
+
+    <!-- Shown whenever play is live but the mouse isn't captured yet. -->
+    <div id="lockhint" class="hidden"><span></span></div>
+
+    <div id="fade"></div>
+
+    <!-- ===== Main menu ===== -->
+    <div id="menu">
+      <div id="menu-inner">
+        <h1>PLATFORM<span>ZERO</span></h1>
+        <div id="menu-sub">Karachi Cantt Station &mdash; Platform 1</div>
+        <nav id="menu-nav">
+          <button data-action="new">BEGIN SHIFT</button>
+          <button data-action="continue" disabled>CONTINUE</button>
+          <button data-action="controls">CONTROLS</button>
+        </nav>
+        <div id="menu-controls" class="hidden">
+          <p>W A S D &mdash; MOVE</p>
+          <p>MOUSE &mdash; LOOK</p>
+          <p>E &mdash; INTERACT</p>
+          <p>ESC &mdash; PAUSE</p>
+          <button data-action="back">BACK</button>
+        </div>
+      </div>
+      <div id="disclaimer">
+        This is a work of fiction. Karachi Cantt Station is used as a real-world
+        setting; all characters, incidents, and story elements depicted are
+        fictional and not based on real events.
+      </div>
+      <div id="warning">
+        Contains themes of child endangerment, psychological distress, and
+        moderate jump scares. Nothing graphic is depicted on screen.
+      </div>
+    </div>
+
+    <!-- ===== Pause / click-to-play ===== -->
+    <div id="pause" class="hidden">
+      <div id="pause-inner">
+        <p id="pause-title">PAUSED</p>
+        <p class="small">CLICK TO CONTINUE</p>
+        <button data-action="quit">QUIT TO MENU</button>
+      </div>
+    </div>
+
+    <div id="loading" class="hidden"><span>LOADING</span></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

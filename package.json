@@ -1,0 +1,19 @@
+{
+  "name": "platform-zero",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Platform Zero — psychological horror set on Platform 1, Karachi Cantt Station.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/press-start-2p": "^5.1.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
